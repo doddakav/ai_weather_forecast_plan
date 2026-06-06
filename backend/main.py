@@ -4,9 +4,7 @@ from langchain_groq import ChatGroq
 from langchain.tools import tool 
 import requests
 import os 
-from dotenv import load_dotenv
 
-load_dotenv()
 app =FastAPI()
 
 OPENWEATHER_API_KEY=os.getenv("OPENWEATHER_API_KEY")
